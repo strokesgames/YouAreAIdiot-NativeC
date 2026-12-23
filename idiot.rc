@@ -1,0 +1,8 @@
+#include "resource.h"
+
+IDI_APP          ICON   "assets/icon.ico"
+IDI_WINDOW       ICON   "assets/lowres.ico"
+IDR_QUESTION_PNG RCDATA "assets/idiotstatic.png"
+IDR_IDIOT_GIF    RCDATA "assets/idiot.gif"
+IDR_SHORT_MP3    RCDATA "assets/you-are-an-idiot.mp3"
+IDR_LONG_MP3     RCDATA "assets/you-are-an-idiot-long.mp3"
