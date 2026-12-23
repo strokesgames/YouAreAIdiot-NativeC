@@ -1,6 +1,6 @@
 # YouAreAIdiotNativeC
 
-yk that old "you are an idiot" thingy with the smiley faces? i rewrote it in native C.
+yk that "you are an idiot" thingy with the annoying ass smiley faces that bounce all over your screen? i rewrote it in native C.
 
 i'm making this for the upcoming 25 year anniversary of YouAreAIdiot
 
